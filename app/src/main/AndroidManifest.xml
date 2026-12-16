@@ -20,7 +20,8 @@
 
     <application
         android:allowBackup="false"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@drawable/round_white"
+
         android:label="JARVIS"
         android:theme="@style/AppTheme">
 
